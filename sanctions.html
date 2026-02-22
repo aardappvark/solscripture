@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanctions &amp; Restricted Regions — SolScripture</title>
+    <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/ADappvarkToolkit/solscripture/main/assets/store/icon.png">
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            background-color: #0A0A0E;
+            color: #E0E0E0;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.7;
+            padding: 2rem 1rem;
+        }
+        .container { max-width: 800px; margin: 0 auto; }
+        header { text-align: center; margin-bottom: 3rem; padding-bottom: 2rem; border-bottom: 1px solid #1a1a2e; }
+        header h1 { color: #9945FF; font-size: 2rem; margin-bottom: 0.25rem; }
+        header .app-name { color: #14F195; font-size: 1rem; letter-spacing: 0.05em; margin-bottom: 0.5rem; }
+        header .updated { color: #888; font-size: 0.85rem; }
+        h2 { color: #9945FF; font-size: 1.35rem; margin-top: 2.5rem; margin-bottom: 1rem; padding-bottom: 0.5rem; border-bottom: 1px solid #1a1a2e; }
+        h3 { color: #14F195; font-size: 1.1rem; margin-top: 1.5rem; margin-bottom: 0.75rem; }
+        p { margin-bottom: 1rem; }
+        ul, ol { margin-bottom: 1rem; padding-left: 1.5rem; }
+        li { margin-bottom: 0.5rem; }
+        a { color: #14F195; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .highlight { color: #14F195; font-weight: 600; }
+        .warning { background: rgba(153, 69, 255, 0.1); border-left: 3px solid #9945FF; padding: 1rem 1.25rem; margin: 1.5rem 0; border-radius: 0 8px 8px 0; }
+        .restricted-list { background: rgba(153, 69, 255, 0.05); border: 1px solid #1a1a2e; border-radius: 8px; padding: 1.5rem; margin: 1.5rem 0; }
+        .restricted-list h3 { margin-top: 0; }
+        .region-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem 2rem; margin-top: 0.75rem; }
+        .region-item { padding: 0.3rem 0; border-bottom: 1px solid rgba(255, 255, 255, 0.05); }
+        footer { margin-top: 4rem; padding-top: 2rem; border-top: 1px solid #1a1a2e; text-align: center; color: #888; font-size: 0.85rem; }
+        footer a { color: #9945FF; }
+        footer p { margin-bottom: 0.5rem; }
+        @media (max-width: 600px) {
+            body { padding: 1.25rem 0.75rem; }
+            header h1 { font-size: 1.6rem; }
+            h2 { font-size: 1.15rem; }
+            .region-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="app-name">SOLSCRIPTURE</div>
+            <h1>Sanctions &amp; Restricted Regions</h1>
+            <div class="updated">Last Updated: February 2026</div>
+        </header>
+
+        <h2>1. Overview</h2>
+        <p>ADappvark ("we", "us", "our") is committed to compliance with all applicable sanctions laws and regulations, including those enforced by the Australian Government through the Department of Foreign Affairs and Trade (DFAT), the Autonomous Sanctions Act 2011 (Cth), and relevant international sanctions regimes.</p>
+        <p>SolScripture ("the App") is a Bible reading application that integrates with the Solana blockchain ecosystem. Due to the regulatory environment surrounding blockchain technology and international sanctions obligations, the App is <strong>not available</strong> in certain regions.</p>
+
+        <h2>2. Restricted Regions</h2>
+        <div class="warning">
+            <p>SolScripture is <strong>strictly prohibited</strong> from being downloaded, installed, accessed, or used in the following sanctioned and restricted regions:</p>
+        </div>
+
+        <div class="restricted-list">
+            <h3>Comprehensively Sanctioned Countries</h3>
+            <div class="region-grid">
+                <div class="region-item"><strong>Cuba</strong> — Comprehensive sanctions (US OFAC, EU, and international)</div>
+                <div class="region-item"><strong>Iran</strong> — Comprehensive sanctions (Australian Autonomous Sanctions Regulations 2011, US OFAC, EU, UN)</div>
+                <div class="region-item"><strong>North Korea (DPRK)</strong> — Comprehensive sanctions (UN Security Council, Australian Autonomous Sanctions, US OFAC, EU)</div>
+                <div class="region-item"><strong>Syria</strong> — Comprehensive sanctions (Australian Autonomous Sanctions Regulations 2011, US OFAC, EU)</div>
+            </div>
+        </div>
+
+        <div class="restricted-list">
+            <h3>Occupied Territories (Ukraine)</h3>
+            <div class="region-grid">
+                <div class="region-item"><strong>Crimea</strong> — Illegally annexed territory; sanctioned by Australia, US, EU, and international community</div>
+                <div class="region-item"><strong>Donetsk People's Republic</strong> — Non-government controlled area; sanctioned under multiple international regimes</div>
+                <div class="region-item"><strong>Luhansk People's Republic</strong> — Non-government controlled area; sanctioned under multiple international regimes</div>
+            </div>
+        </div>
+
+        <div class="restricted-list">
+            <h3>Countries Subject to Significant Sanctions</h3>
+            <div class="region-grid">
+                <div class="region-item"><strong>Russia</strong> — Extensive sanctions following the invasion of Ukraine (Australian Autonomous Sanctions, US OFAC, EU, UK, and allied nations)</div>
+                <div class="region-item"><strong>Belarus</strong> — Sanctioned for support of Russia's invasion of Ukraine and human rights violations (Australian, US, EU sanctions)</div>
+                <div class="region-item"><strong>Myanmar</strong> — Sanctions related to military coup and human rights abuses (Australian Autonomous Sanctions, US, EU)</div>
+                <div class="region-item"><strong>Venezuela</strong> — Sectoral sanctions related to governance and human rights concerns (US OFAC, EU, Canadian sanctions)</div>
+            </div>
+        </div>
+
+        <div class="restricted-list">
+            <h3>Conflict and Instability Regions</h3>
+            <div class="region-grid">
+                <div class="region-item"><strong>Zimbabwe</strong> — Targeted sanctions related to governance concerns (US, EU, and international measures)</div>
+                <div class="region-item"><strong>South Sudan</strong> — Sanctions related to ongoing civil conflict and humanitarian crisis (UN, US, EU, Australian measures)</div>
+                <div class="region-item"><strong>Central African Republic</strong> — Sanctions related to armed conflict and instability (UN Security Council, EU)</div>
+                <div class="region-item"><strong>Democratic Republic of the Congo</strong> — Sanctions related to armed groups and conflict minerals (UN Security Council, US, EU)</div>
+                <div class="region-item"><strong>Libya</strong> — Sanctions related to political instability and armed conflict (UN Security Council, US, EU, Australian measures)</div>
+                <div class="region-item"><strong>Somalia</strong> — Sanctions related to terrorism and armed conflict (UN Security Council, US, EU, Australian measures)</div>
+            </div>
+        </div>
+
+        <h2>3. Legal Basis</h2>
+        <p>These regional restrictions are implemented in compliance with the following legal frameworks:</p>
+
+        <h3>3.1 Australian Law</h3>
+        <ul>
+            <li><strong>Autonomous Sanctions Act 2011 (Cth)</strong> — Provides the framework for Australia to impose autonomous sanctions independently of the United Nations</li>
+            <li><strong>Autonomous Sanctions Regulations 2011 (Cth)</strong> — Specifies sanctioned countries, entities, and individuals</li>
+            <li><strong>Charter of the United Nations Act 1945 (Cth)</strong> — Implements UN Security Council sanctions resolutions in Australian law</li>
+            <li><strong>Criminal Code Act 1995 (Cth), Division 102</strong> — Offences relating to sanctions contraventions</li>
+        </ul>
+
+        <h3>3.2 International Frameworks</h3>
+        <ul>
+            <li>United Nations Security Council sanctions resolutions</li>
+            <li>Financial Action Task Force (FATF) recommendations and jurisdictional assessments</li>
+            <li>Solana ecosystem compliance guidelines and dApp store requirements</li>
+        </ul>
+
+        <h2>4. User Obligations</h2>
+        <p>By using SolScripture, you represent, warrant, and agree that:</p>
+        <ul>
+            <li>You are <strong>not</strong> located in, a citizen of, a resident of, or ordinarily present in any of the restricted regions listed above</li>
+            <li>You are <strong>not</strong> a person or entity listed on any government sanctions list, including but not limited to the Australian DFAT Consolidated List, US OFAC Specially Designated Nationals (SDN) List, EU Consolidated List, or UN Security Council Consolidated List</li>
+            <li>You are <strong>not</strong> owned or controlled by, or acting on behalf of, any person or entity located in a restricted region or on any sanctions list</li>
+            <li>You will <strong>not</strong> use the App for the benefit of any person or entity located in a restricted region or on any sanctions list</li>
+            <li>You will comply with all applicable sanctions laws and regulations in your jurisdiction</li>
+        </ul>
+
+        <h2>5. VPN and Circumvention Prohibition</h2>
+        <div class="warning">
+            <p>The use of virtual private networks (VPNs), proxy servers, Tor, or any other technology to circumvent regional restrictions and access SolScripture from a restricted region is <strong>strictly prohibited</strong>.</p>
+        </div>
+        <p>Circumvention of regional restrictions:</p>
+        <ul>
+            <li>Constitutes a violation of these terms and will result in immediate termination of your license to use the App</li>
+            <li>May constitute a violation of applicable sanctions laws, which can carry severe civil and criminal penalties</li>
+            <li>Under Australian law, sanctions violations can result in penalties of up to 10 years' imprisonment and/or significant financial penalties for individuals, and substantial fines for corporations</li>
+        </ul>
+
+        <h2>6. Compliance Measures</h2>
+        <p>ADappvark implements the following measures to enforce regional restrictions:</p>
+        <ul>
+            <li><strong>Location Verification:</strong> The App may request approximate location data to verify regional compliance. This data is processed momentarily and not stored or transmitted.</li>
+            <li><strong>Ongoing Monitoring:</strong> We reserve the right to implement additional compliance verification measures as required by evolving sanctions regimes.</li>
+            <li><strong>Cooperation with Authorities:</strong> ADappvark will cooperate with relevant authorities in connection with any investigation into sanctions violations.</li>
+        </ul>
+
+        <h2>7. Changes to Restricted Regions</h2>
+        <p>The list of restricted regions may be updated at any time to reflect changes in applicable sanctions laws and regulations. Such updates will be reflected by modifying this page and updating the "Last Updated" date. It is your responsibility to review this policy periodically and ensure continued compliance.</p>
+
+        <h2>8. Disclaimer</h2>
+        <p>ADappvark provides this sanctions information for general compliance purposes. This document does not constitute legal advice. Users should consult with qualified legal counsel regarding their specific sanctions compliance obligations.</p>
+        <p>ADappvark disclaims all liability for any consequences arising from the use of the App in restricted regions, including any legal penalties, fines, imprisonment, or other repercussions. Users who access the App in violation of regional restrictions do so entirely at their own risk.</p>
+
+        <h2>9. Reporting</h2>
+        <p>If you become aware of any use of SolScripture in a restricted region or by a sanctioned person or entity, please report it to:</p>
+        <p><strong>ADappvark</strong><br>
+        Email: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></p>
+
+        <h2>10. Governing Law</h2>
+        <p>This Sanctions and Restricted Regions policy is governed by the laws of <strong>New South Wales, Australia</strong>. Any disputes arising from this policy shall be subject to the exclusive jurisdiction of the courts of New South Wales, Australia.</p>
+
+        <footer>
+            <p>&copy; 2025–2026 ADappvark. All rights reserved.</p>
+            <p><a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></p>
+            <p><a href="index.html">&larr; Back to Index</a></p>
+        </footer>
+    </div>
+</body>
+</html>

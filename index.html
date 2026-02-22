@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SolScripture — Free Bible Reading for Solana Seeker</title>
+    <meta name="description" content="SolScripture: Free Bible reading app for Solana Seeker with 4 public domain translations, bookmarks, highlights, notes, reading plans, and more.">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { background: #0A0A0E; color: #E0E0E0; font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.7; padding: 40px 20px; max-width: 800px; margin: 0 auto; }
+        h1 { color: #FFD700; font-size: 2.4em; margin-bottom: 4px; }
+        h2 { color: #14F195; font-size: 1.4em; margin-top: 32px; margin-bottom: 12px; }
+        p { margin-bottom: 16px; }
+        a { color: #9945FF; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .subtitle { color: #999; font-size: 1.15em; margin-bottom: 32px; }
+        .badge { display: inline-block; background: #18182E; border: 1px solid #9945FF; color: #9945FF; padding: 8px 20px; border-radius: 20px; font-size: 0.9em; margin-bottom: 32px; font-weight: 600; }
+        .description { color: #ccc; font-size: 1.02em; margin-bottom: 24px; line-height: 1.8; }
+        .features { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 24px 0 40px; }
+        @media (max-width: 600px) { .features { grid-template-columns: 1fr; } }
+        .feature { background: #12121A; border: 1px solid #1a1a2e; border-radius: 12px; padding: 20px; }
+        .feature-icon { font-size: 1.8em; margin-bottom: 8px; }
+        .feature-title { color: #14F195; font-weight: 600; margin-bottom: 4px; }
+        .feature-desc { color: #999; font-size: 0.9em; }
+        .translations { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0 32px; }
+        .translation-item { background: #18182E; border: 1px solid #2a2a3e; color: #E0E0E0; padding: 8px 16px; border-radius: 16px; font-size: 0.9em; font-weight: 600; }
+        .translation-item span { color: #999; font-weight: 400; font-size: 0.85em; display: block; }
+        .supported { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 32px; }
+        .supported-item { background: #18182E; color: #ccc; padding: 6px 14px; border-radius: 16px; font-size: 0.85em; }
+        .legal-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; margin: 24px 0; }
+        @media (max-width: 600px) { .legal-grid { grid-template-columns: 1fr 1fr; } }
+        .legal-link { display: block; background: #12121A; border: 1px solid #1a1a2e; border-radius: 8px; padding: 16px; text-align: center; transition: border-color 0.2s; }
+        .legal-link:hover { border-color: #9945FF; text-decoration: none; }
+        .legal-link-title { color: #9945FF; font-weight: 600; font-size: 0.95em; }
+        .legal-link-desc { color: #666; font-size: 0.8em; margin-top: 4px; }
+        .contact { color: #999; font-size: 0.95em; margin-top: 24px; }
+        .contact a { color: #9945FF; }
+        .footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid #1a1a2e; color: #666; font-size: 0.85em; }
+        .hero-icon { font-size: 3em; margin-bottom: 16px; }
+    </style>
+</head>
+<body>
+    <div class="hero-icon">&#128214;</div>
+    <h1>SolScripture</h1>
+    <p class="subtitle">Free Bible Reading for Solana Seeker</p>
+    <span class="badge">Available on the Solana dApp Store</span>
+
+    <p class="description">
+        SolScripture brings the Bible to your Solana Seeker device with four complete public domain
+        translations. Read, study, and engage with Scripture — completely free, with no ads and no tracking.
+        Connect your Solana wallet via Sign In With Solana for a personalised experience.
+    </p>
+
+    <h2>Translations</h2>
+    <div class="translations">
+        <div class="translation-item">BSB<span>Berean Standard Bible</span></div>
+        <div class="translation-item">KJV<span>King James Version</span></div>
+        <div class="translation-item">WEB<span>World English Bible</span></div>
+        <div class="translation-item">ASV<span>American Standard Version</span></div>
+    </div>
+
+    <h2>Features</h2>
+    <div class="features">
+        <div class="feature">
+            <div class="feature-icon">&#128278;</div>
+            <div class="feature-title">Bookmarks</div>
+            <div class="feature-desc">Save your place and return to favourite passages at any time.</div>
+        </div>
+        <div class="feature">
+            <div class="feature-icon">&#128221;</div>
+            <div class="feature-title">Highlights &amp; Notes</div>
+            <div class="feature-desc">Highlight verses in colour and add personal study notes to any passage.</div>
+        </div>
+        <div class="feature">
+            <div class="feature-icon">&#128197;</div>
+            <div class="feature-title">Reading Plans</div>
+            <div class="feature-desc">Follow structured reading plans to guide you through the Bible at your own pace.</div>
+        </div>
+        <div class="feature">
+            <div class="feature-icon">&#129504;</div>
+            <div class="feature-title">Verse Memory</div>
+            <div class="feature-desc">Memorise key verses with built-in flashcard-style memory tools.</div>
+        </div>
+        <div class="feature">
+            <div class="feature-icon">&#128264;</div>
+            <div class="feature-title">Text-to-Speech</div>
+            <div class="feature-desc">Listen to Scripture read aloud with on-device text-to-speech.</div>
+        </div>
+        <div class="feature">
+            <div class="feature-icon">&#128274;</div>
+            <div class="feature-title">Private &amp; Secure</div>
+            <div class="feature-desc">No accounts required, no tracking, no analytics. All data stored locally on your device.</div>
+        </div>
+    </div>
+
+    <h2>Supported Features</h2>
+    <div class="supported">
+        <span class="supported-item">4 Translations</span>
+        <span class="supported-item">Bookmarks</span>
+        <span class="supported-item">Highlights</span>
+        <span class="supported-item">Notes</span>
+        <span class="supported-item">Reading Plans</span>
+        <span class="supported-item">Verse Memory</span>
+        <span class="supported-item">Text-to-Speech</span>
+        <span class="supported-item">SIWS Wallet</span>
+        <span class="supported-item">SGT Verification</span>
+        <span class="supported-item">No Ads</span>
+        <span class="supported-item">No Tracking</span>
+        <span class="supported-item">28 Languages</span>
+        <span class="supported-item">TalkBack Accessible</span>
+    </div>
+
+    <h2>Legal Documents</h2>
+    <div class="legal-grid">
+        <a href="privacy.html" class="legal-link">
+            <div class="legal-link-title">Privacy Policy</div>
+            <div class="legal-link-desc">Data practices & rights</div>
+        </a>
+        <a href="terms.html" class="legal-link">
+            <div class="legal-link-title">Terms of Service</div>
+            <div class="legal-link-desc">Usage terms & conditions</div>
+        </a>
+        <a href="copyright.html" class="legal-link">
+            <div class="legal-link-title">Copyright Notice</div>
+            <div class="legal-link-desc">Trademarks & attribution</div>
+        </a>
+        <a href="license.html" class="legal-link">
+            <div class="legal-link-title">License</div>
+            <div class="legal-link-desc">App & open source licenses</div>
+        </a>
+        <a href="disclaimer.html" class="legal-link">
+            <div class="legal-link-title">Disclaimer</div>
+            <div class="legal-link-desc">Risk disclosure</div>
+        </a>
+        <a href="sanctions.html" class="legal-link">
+            <div class="legal-link-title">Sanctions Policy</div>
+            <div class="legal-link-desc">Restricted regions</div>
+        </a>
+    </div>
+
+    <div class="contact">
+        <p>Developer: <strong style="color: #E0E0E0;">ADappvark</strong></p>
+        <p>Contact: <a href="mailto:aardappvark@proton.me">aardappvark@proton.me</a></p>
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2025–2026 ADappvark. All rights reserved.</p>
+    </div>
+</body>
+</html>
