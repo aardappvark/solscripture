@@ -65,17 +65,18 @@
 <body>
     <h1>Privacy Policy</h1>
     <p class="subtitle">SolScripture &mdash; Last updated: 8 August 2026</p>
-    <span class="badge">No accounts &middot; No analytics &middot; No adverts</span>
+    <span class="badge">No accounts &middot; No adverts &middot; Anonymous analytics you can switch off</span>
 
     <h2>Overview</h2>
-    <p>SolScripture is a Bible reading application built for the Solana Seeker device. It has no accounts, no adverts, no analytics and no trackers, and we operate no servers that receive your data. <span class="highlight">We do not collect or store any personal information.</span> There is exactly one case in which data leaves your device: if you choose to sign in with a Solana wallet, your wallet's public address is sent to a public Solana RPC provider so the app can check Seeker Genesis Token status. That case is described in full under &ldquo;Network requests&rdquo; below.</p>
+    <p>SolScripture is a Bible reading application built for the Solana Seeker device. It has no accounts, no adverts and no third-party trackers. <span class="highlight">We do not collect or store any personal information.</span> Your reading &mdash; the passages you open, your notes, highlights, bookmarks, plan progress and searches &mdash; stays on your device and is never sent anywhere.</p>
+    <p>Two things do leave your device, both described in full under &ldquo;Network requests&rdquo; below. First, an anonymous usage count: a single event name such as <code>chapter_read</code>, sent to an endpoint of ours, with no verse reference, no search term, no identifier and no way to link it to you. You can switch it off in <span class="highlight">Settings &gt; Anonymous Analytics</span>. Second, if &mdash; and only if &mdash; you choose to sign in with a Solana wallet, your wallet's public address is sent to a public Solana RPC provider so the app can check Seeker Genesis Token status.</p>
 
     <hr class="divider">
 
     <h2>Data We Do Not Collect</h2>
     <ul>
         <li>No personally identifiable information (PII)</li>
-        <li>No analytics or usage tracking</li>
+        <li>No behavioural tracking, profiling or session data (the anonymous per-day event counts described below identify no user and no session)</li>
         <li>No advertising identifiers</li>
         <li>No cookies or third-party trackers</li>
         <li>No crash reporting that includes personal data</li>
@@ -94,11 +95,12 @@
     <p>If Android Backup is enabled on your device, the App's settings and progress data are included in your device's encrypted Google backup, survive uninstalling the App, and may be restored when you reinstall. Wallet data is always excluded from backup. You can exclude the App from backup in Android Settings or delete the backup from your Google account.</p>
 
     <h2>Network requests</h2>
-    <p>All scripture text, reading plans and cross-references are bundled inside the app and are read offline. The app contacts exactly one network host:</p>
+    <p>All scripture text, reading plans and cross-references are bundled inside the app and are read offline. Reading the Bible in SolScripture never requires a network connection. The app contacts exactly two hosts:</p>
     <ul>
-        <li><span class="highlight">api.mainnet-beta.solana.com</span> &mdash; to verify Seeker Genesis Token status after you sign in with a wallet, the App sends your wallet's public address to this public Solana RPC provider. The provider receives your IP address and the public address. Private keys never leave your wallet.</li>
+        <li><span class="highlight">solscripture-analytics.vercel.app</span> &mdash; an endpoint we operate, for anonymous aggregate usage counts. The entire request body is one event name, for example <code>{"event_type":"chapter_read"}</code>. It carries no book, chapter or verse reference, no note, highlight or bookmark, no search term, no wallet address, no device or advertising identifier, no install id, no session id and no location. Our host records the request's approximate country (derived by the hosting provider from the connection) and the date, and keeps a running count per event name, per country, per day. IP addresses are not stored. Because the request carries no identifier, the counts cannot be tied to you, to your device, or to each other. Switch it off in <span class="highlight">Settings &gt; Anonymous Analytics</span> and nothing is sent to this host at all.</li>
+        <li><span class="highlight">api.mainnet-beta.solana.com</span> &mdash; to verify Seeker Genesis Token status after you sign in with a wallet, the App sends your wallet's public address to this public Solana RPC provider. The provider receives your IP address and the public address. Private keys never leave your wallet. If you never sign in with a wallet, this request never happens.</li>
     </ul>
-    <p>If you never sign in with a wallet, the app makes no network requests at all. There is no analytics host, no crash-reporting host and no advertising host.</p>
+    <p>There is no crash-reporting host and no advertising host, and no other host of any kind.</p>
 
     <h2>Location Data</h2>
     <p>SolScripture requests <span class="highlight">no location permission</span> and collects no location data. Regional availability is determined entirely on-device from your SIM or mobile-network country code, your device locale and your device time zone. None of these values is transmitted anywhere.</p>
@@ -116,7 +118,7 @@
     </ul>
 
     <h2>Third-Party Services</h2>
-    <p>SolScripture integrates no third-party analytics, advertising or data-collection service. The only third party that can receive anything about you is the Solana RPC provider named above, and only if you sign in with a wallet.</p>
+    <p>SolScripture integrates no third-party analytics SDK, advertising network or data-collection service. The anonymous counts described above go to an endpoint we run ourselves, not to a third party. The only third party that can receive anything about you is the Solana RPC provider named above, and only if you sign in with a wallet.</p>
 
     <h2>Your Choices</h2>
     <p>Because no data reaches us, there is nothing for us to disclose, correct or delete on request. To remove locally stored data, disconnect your wallet in Settings, clear the app's storage in Android Settings, or uninstall the app (see &ldquo;Android Backup&rdquo; above if backup is enabled). You can export your bookmarks, highlights and notes at any time from Settings &rarr; Export &amp; Backup.</p>
